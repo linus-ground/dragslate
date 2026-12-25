@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dragslate — Screen translator for Mac</title>
+<meta name="description" content="Dragslate translates any text you can see on your Mac's screen.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6e6e73; --line:#e5e5e7; --accent:#08727a; --accent-fg:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161617; --fg:#f5f5f7; --muted:#a1a1a6; --line:#2c2c2e; --accent:#4cc2b4; --accent-fg:#06282b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 72px 20px 56px; }
+  img.icon { width: 96px; height: 96px; }
+  h1 { font-size: 34px; margin: 12px 0 4px; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  .btn { display:inline-block; background:var(--accent); color:var(--accent-fg); text-decoration:none;
+         padding: 11px 22px; border-radius: 10px; font-weight: 600; }
+  .req { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  h2 { font-size: 18px; margin: 44px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  ol, ul { padding-left: 20px; margin: 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: 13px; margin-top: 48px; }
+  .shot { width: min(960px, calc(100vw - 40px)); margin: 36px 0 0 50%; transform: translateX(-50%); }
+  .shot img, figure img { display: block; width: 100%; height: auto; border-radius: 12px;
+         box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 12px 40px rgba(0,0,0,.14); }
+  figure { margin: 20px 0 28px; }
+  figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="">
+  <h1>Dragslate</h1>
+  <p class="lead">Drag over any part of your Mac's screen and read the translation in place. Recognition and translation run on your Mac, with no account required.</p>
+
+  <a class="btn" href="https://github.com/linus-ground/dragslate/releases/latest">Download the latest version</a>
+  <p class="req">Requires a Mac with Apple silicon (M1 or later) and macOS 26.4 or later.</p>
+
+  <picture class="shot">
+    <source srcset="screenshots/main-dark.png" media="(prefers-color-scheme: dark)">
+    <img src="screenshots/main-light.png" width="1600" height="1006"
+         alt="A Japanese page with the selected area replaced by its English translation, and a toolbar below it">
+  </picture>
+
+  <h2>Select what you see</h2>
+  <p>Press <strong>Shift-Command-2</strong>, then drag over an area or click a window. It works with text you can't copy, such as images, scanned pages, videos, and app interfaces.</p>
+  <figure>
+    <img src="screenshots/select.png" width="1600" height="1006" loading="lazy"
+         alt="The screen dimmed except for a selected area with teal corner marks and its size, 640 by 420">
+    <figcaption>The screen freezes while you select, so you can catch open menus and passing subtitles.</figcaption>
+  </figure>
+  <p>You can change the shortcut in Settings.</p>
+
+  <h2>Compare with the original</h2>
+  <p>Show the original again with one click, or switch to a list with both versions and copy the text you need.</p>
+  <figure>
+    <img src="screenshots/list.png" width="1600" height="1006" loading="lazy"
+         alt="A list showing each Japanese paragraph followed by its English translation">
+    <figcaption>The list view shows each paragraph with its translation.</figcaption>
+  </figure>
+
+  <h2>Languages</h2>
+  <p>Dragslate detects the source language of each paragraph and translates it into your macOS language. You can choose either one yourself, and change them on the result without selecting the area again.
+     The available languages are those supported by macOS.</p>
+
+  <h2>Privacy</h2>
+  <p>Captured images stay in memory and are discarded when you close the translation. Dragslate itself connects to the internet only to check for and download updates; macOS downloads languages when you ask for them.</p>
+
+  <h2>Installation</h2>
+  <ol>
+    <li>Download <code>Dragslate-x.y.z.dmg</code> from the release page and open it.</li>
+    <li>Drag Dragslate into the Applications folder.</li>
+    <li>Launch Dragslate from the Applications folder. It appears in the menu bar, not in the Dock.</li>
+    <li>When asked, turn on Dragslate under <strong>Screen Recording</strong> in System Settings, then reopen the app.</li>
+  </ol>
+
+  <h2>Updates</h2>
+  <p>Dragslate checks for updates once a day. When a new version is available, choose <strong>Install Update</strong> and Dragslate will download, verify, and install it, then relaunch.
+     You can also check manually from the menu bar icon, or change how updates work in Settings.</p>
+
+  <h2>Limitations</h2>
+  <ul>
+    <li>Video protected by DRM may be captured as a black area and cannot be translated.</li>
+    <li>Tilted text, such as text on paper in a photo, is shown in the list view only.</li>
+    <li>Very short labels without context may be translated inaccurately.</li>
+  </ul>
+
+  <h2>License</h2>
+  <p><a href="https://github.com/linus-ground/dragslate/blob/main/LICENSE.md">PolyForm Perimeter License 1.0.0</a>.
+     You may use and share Dragslate for any purpose, including commercial use, except to provide others with a product that competes with Dragslate.</p>
+
+  <footer>Update feed: <a href="appcast.xml">appcast.xml</a> · <a href="https://github.com/linus-ground/dragslate/releases">All releases</a></footer>
+</main>
+</body>
+</html>
