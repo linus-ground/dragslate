@@ -6,5 +6,15 @@
     <link>https://linus-ground.github.io/dragslate/appcast.xml</link>
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
+    <item>
+      <title>Dragslate 0.1.0</title>
+      <pubDate>Fri, 25 Dec 2026 11:45:58 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 26.4 or later.</p><p>First release.</p><ul><li>Press Shift-Command-2, then drag over an area or click a window to translate the text you can see</li><li>The translation appears in place of the original text; switch to a list to compare both</li><li>Choose the source and target languages, with automatic detection and your macOS language as defaults</li><li>Settings for the shortcut, opening at login, languages, and updates</li><li>Text recognition and translation run on your Mac</li><li>English and Korean interface, and in-app updates</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/dragslate/releases/download/v0.1.0/Dragslate-0.1.0.dmg" length="1978925" type="application/octet-stream" sparkle:edSignature="8lXK9c6a7G3Q9g5KnKiAnYEd/fSO/N80Bv5APP9KePbXwk6hjbh9fRt8+ISg4ExDpEkgRahGHQUn5CF43SLtDA=="/>
+    </item>
   </channel>
 </rss>
